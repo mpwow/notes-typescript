@@ -1,0 +1,14 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--spacing-xl);
+  display: flex;
+  flex-direction: column;
+}
+
+.title {
+  font-size: var(--font-size-l);
+  font-weight: 500;
+  color: var(--black);
+  margin: 0;
+}

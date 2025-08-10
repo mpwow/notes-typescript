@@ -6,7 +6,7 @@ import {SingleNote} from "./pages/SingleNote/SingleNote.tsx";
 
 function App() {
     return (
-        <BrowserRouter>
+        <BrowserRouter basename="/notes-typescript">
             <Routes>
                 <Route path="/" element={<Main/>} />
                 <Route path="/notes/:noteId" element={<SingleNote/>} />
